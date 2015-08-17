@@ -7,4 +7,4 @@ Stack:
 +Flask
 +Postgresql
 +jinja2
-    +Angular
++ Angular
