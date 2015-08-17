@@ -5,6 +5,6 @@ This application is used for All Pool Spa. It is at the beginning stages and is 
 Stack:
 + Python 2.7.10
 + Flask
-+ Postgresql
-+ jinja2
++ PostgreSQL
++ Jinja2
 + Angular
